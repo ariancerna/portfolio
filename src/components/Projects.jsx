@@ -144,6 +144,13 @@ function CaseStudy({ project, index, t }) {
               </a>
             )}
           </div>
+
+          {project.slowDemo && (
+            <p className="mt-3 flex items-start gap-2 text-sm leading-snug text-faint">
+              <span className="mt-[7px] w-1.5 h-1.5 shrink-0 rounded-full bg-line-strong" aria-hidden="true"></span>
+              {t.projects.slowDemo}
+            </p>
+          )}
         </Reveal>
       </div>
     </article>
