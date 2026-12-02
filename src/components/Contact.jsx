@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { CV_FILENAME, CV_URL, EMAIL, GITHUB_URL, WHATSAPP_DISPLAY, trackCV, trackWhatsApp, whatsappLink } from '../lib/contact'
+import { CV_FILENAME, CV_URL, EMAIL, GITHUB_URL, LINKEDIN_URL, WHATSAPP_DISPLAY, trackCV, trackWhatsApp, whatsappLink } from '../lib/contact'
 import { ExternalIcon, WhatsAppIcon } from './Icons'
 import Reveal from './Reveal'
 import Section from './Section'
@@ -29,6 +29,7 @@ export default function Contact({ t }) {
   const channels = [
     { label: 'WhatsApp', value: WHATSAPP_DISPLAY, href: whatsappLink(t.hero.waMessage), onClick: trackWhatsApp('contacto'), external: true },
     { label: 'Email', value: EMAIL, href: `mailto:${EMAIL}` },
+    { label: 'LinkedIn', value: 'linkedin.com/in/ariancerna', href: LINKEDIN_URL, external: true },
     { label: 'GitHub', value: 'github.com/ariancerna', href: GITHUB_URL, external: true },
     { label: 'CV', value: c.cv, href: CV_URL, download: CV_FILENAME, onClick: trackCV('contacto') },
   ]
