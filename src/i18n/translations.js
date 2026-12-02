@@ -171,7 +171,7 @@ export const translations = {
     about: {
       kicker: 'SOBRE MÍ',
       title: 'Arian Cerna, programador full-stack',
-      p1: 'Estudio Ingeniería de Sistemas en la UTP y acabo de terminar el 8.º ciclo. En paralelo hago páginas web y sistemas por encargo.',
+      p1: 'Estudio Ingeniería de Sistemas e Informática en la UTP y acabo de terminar el 8.º ciclo. En paralelo hago páginas web y sistemas por encargo.',
       p2: 'En frontend uso React, Next.js y Angular con TypeScript. En backend, Java con Spring Boot, Python con FastAPI o Node.js, sobre PostgreSQL o MySQL. Escribo pruebas automáticas y despliego con Docker en Vercel, Render o un servidor propio.',
       recruiterKicker: 'PARA EMPRESAS',
       recruiterTitle: 'Busco prácticas preprofesionales en desarrollo de software.',
@@ -396,7 +396,7 @@ export const translations = {
     about: {
       kicker: 'ABOUT ME',
       title: 'Arian Cerna, full-stack developer',
-      p1: 'I study Systems Engineering at UTP and just finished my 8th term. Alongside that, I build websites and systems for clients.',
+      p1: 'I study Systems and Computer Engineering at UTP and just finished my 8th term. Alongside that, I build websites and systems for clients.',
       p2: 'On the frontend I use React, Next.js and Angular with TypeScript. On the backend, Java with Spring Boot, Python with FastAPI or Node.js, on PostgreSQL or MySQL. I write automated tests and deploy with Docker on Vercel, Render or my own server.',
       recruiterKicker: 'FOR COMPANIES',
       recruiterTitle: 'I am looking for a software development internship.',
