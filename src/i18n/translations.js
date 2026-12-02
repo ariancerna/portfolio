@@ -62,7 +62,7 @@ export const translations = {
     projects: {
       kicker: 'PROYECTOS',
       title: 'Trabajo reciente',
-      desc: 'Cuatro tienen demo abierta. El código de todos está en mi GitHub.',
+      desc: 'Cinco tienen demo abierta. El código de todos está en mi GitHub.',
       problem: 'Para quién',
       solution: 'Qué hace',
       result: 'Estado',
@@ -77,15 +77,21 @@ export const translations = {
       items: {
         titan: {
           subtitle: 'Reservas de clases para un gimnasio',
-          problem: 'Titan Gym, un gimnasio de Carabayllo. Lo desarrollé como proyecto de la universidad.',
-          solution: 'El socio ve los horarios y los cupos que quedan, y reserva. Si la clase está llena pasa a lista de espera, y el cupo se le asigna solo cuando alguien cancela. En recepción se marca la llegada escaneando un QR.',
-          result: 'En línea. Tiene más de 260 pruebas automáticas. Una de ellas simula a dos personas reservando el último cupo al mismo tiempo.',
+          problem: 'Titan Gym, un gimnasio de Carabayllo. Fue el proyecto final de un curso, en un grupo de cuatro; yo programé la aplicación.',
+          solution: 'El socio ve los horarios y los cupos que quedan, y reserva. Si la clase está llena pasa a lista de espera, y el cupo se le asigna solo cuando alguien cancela. En recepción se marca la llegada con un QR, y el panel avisa qué socios tienen más riesgo de faltar para confirmarles por WhatsApp.',
+          result: 'En línea. El administrador del gimnasio lo probó con sus socios y la confirmación por WhatsApp se agregó a pedido suyo. Tiene más de 260 pruebas automáticas.',
         },
         iglesia: {
           subtitle: 'Web de una iglesia en Huaral',
           problem: 'Iglesia Jesucristo Fuente de Vida, en Huaral.',
           solution: 'Reemplazó a 8 páginas HTML que se editaban a mano. Tiene blog con su propio editor, ministerios, horarios, donaciones por Yape y formularios de contacto.',
           result: 'En producción en jesucristofuentedevida.org, con modo claro y oscuro.',
+        },
+        legal: {
+          subtitle: 'Expedientes y plazos para un estudio jurídico',
+          problem: 'Un estudio de abogados ficticio, como caso de un curso de la universidad. Lo hice solo.',
+          solution: 'Registra expedientes, tareas y plazos legales. Cuenta los plazos en días hábiles y marca el riesgo de cada uno, avisa cuando alguien tiene demasiadas tareas y guarda quién hizo cada cambio. Cuatro roles con permisos distintos.',
+          result: 'En línea con 5000 expedientes de prueba. Backend en Spring Boot con 84 pruebas, frontend en Angular.',
         },
         churchEvents: {
           subtitle: 'Inscripciones y pagos de campamentos',
@@ -101,8 +107,8 @@ export const translations = {
         },
         voley: {
           subtitle: 'Plataforma de un club de vóley',
-          problem: 'El Golazo Club. Lo hicimos en equipo para un curso de la universidad.',
-          solution: 'El administrador, los profesores y los alumnos entran cada uno con su cuenta. Se manejan categorías, horarios, asistencia y mensualidades.',
+          problem: 'El Golazo Club. Lo hicimos entre diez personas para un curso de la universidad; fui quien más código aportó.',
+          solution: 'El administrador, los profesores y los alumnos entran cada uno con su cuenta. Se manejan categorías, horarios, asistencia con código de barras, mensualidades y anuncios.',
           result: 'En línea. La API está documentada con Swagger.',
         },
       },
@@ -164,8 +170,8 @@ export const translations = {
     about: {
       kicker: 'SOBRE MÍ',
       title: 'Arian Cerna, programador full-stack',
-      p1: 'Estudio Ingeniería de Sistemas en la UTP y voy en 8.º ciclo. En paralelo hago páginas web y sistemas por encargo.',
-      p2: 'En frontend uso React y Next.js con TypeScript. En backend, Java con Spring Boot, Python con FastAPI o Node.js, sobre PostgreSQL o MySQL. Escribo pruebas automáticas y despliego con Docker o Vercel.',
+      p1: 'Estudio Ingeniería de Sistemas en la UTP y acabo de terminar el 8.º ciclo. En paralelo hago páginas web y sistemas por encargo.',
+      p2: 'En frontend uso React, Next.js y Angular con TypeScript. En backend, Java con Spring Boot, Python con FastAPI o Node.js, sobre PostgreSQL o MySQL. Escribo pruebas automáticas y despliego con Docker en Vercel, Render o un servidor propio.',
       recruiterKicker: 'PARA EMPRESAS',
       recruiterTitle: 'Busco prácticas preprofesionales en desarrollo de software.',
       recruiterPoints: [
@@ -276,7 +282,7 @@ export const translations = {
     projects: {
       kicker: 'PROJECTS',
       title: 'Recent work',
-      desc: 'Four have an open demo. The code for all of them is on my GitHub.',
+      desc: 'Five have an open demo. The code for all of them is on my GitHub.',
       problem: 'For',
       solution: 'What it does',
       result: 'Status',
@@ -291,15 +297,21 @@ export const translations = {
       items: {
         titan: {
           subtitle: 'Class bookings for a gym',
-          problem: 'Titan Gym, a gym in Carabayllo, Lima. I built it as a university project.',
-          solution: 'Members see the schedule and the spots left, and book. If a class is full they join a waitlist, and the spot is assigned to them automatically when someone cancels. At the front desk, arrivals are checked in by scanning a QR code.',
-          result: 'Live. It has more than 260 automated tests. One of them simulates two people booking the last spot at the same moment.',
+          problem: 'Titan Gym, a gym in Carabayllo, Lima. It was the final project for a course, in a group of four; I built the application.',
+          solution: 'Members see the schedule and the spots left, and book. If a class is full they join a waitlist, and the spot is assigned to them automatically when someone cancels. Arrivals are checked in with a QR code, and the dashboard flags which members are most likely to miss a class so staff can confirm with them on WhatsApp.',
+          result: 'Live. The gym\'s manager tried it with members, and WhatsApp confirmation was added at his request. It has more than 260 automated tests.',
         },
         iglesia: {
           subtitle: 'Website for a church in Huaral',
           problem: 'Jesucristo Fuente de Vida Church, in Huaral, Peru.',
           solution: 'It replaced 8 HTML pages that were edited by hand. It has a blog with its own editor, ministries, service times, donations through Yape and contact forms.',
           result: 'In production at jesucristofuentedevida.org, with light and dark mode.',
+        },
+        legal: {
+          subtitle: 'Case files and deadlines for a law firm',
+          problem: 'A fictional law firm, as a case study for a university course. I built it on my own.',
+          solution: 'It tracks case files, tasks and legal deadlines. Deadlines are counted in business days and flagged by risk, it warns when someone has too many tasks, and it records who made every change. Four roles with different permissions.',
+          result: 'Live with 5,000 sample case files. Spring Boot backend with 84 tests, Angular frontend.',
         },
         churchEvents: {
           subtitle: 'Sign-ups and payments for church camps',
@@ -315,8 +327,8 @@ export const translations = {
         },
         voley: {
           subtitle: 'Platform for a volleyball club',
-          problem: 'El Golazo Club. We built it as a team for a university course.',
-          solution: 'The admin, the coaches and the students each log in with their own account. It handles categories, schedules, attendance and monthly fees.',
+          problem: 'El Golazo Club. Ten of us built it for a university course; I contributed the most code.',
+          solution: 'The admin, the coaches and the students each log in with their own account. It handles categories, schedules, barcode attendance, monthly fees and announcements.',
           result: 'Live. The API is documented with Swagger.',
         },
       },
@@ -378,8 +390,8 @@ export const translations = {
     about: {
       kicker: 'ABOUT ME',
       title: 'Arian Cerna, full-stack developer',
-      p1: 'I study Systems Engineering at UTP, where I am in my 8th term. Alongside that, I build websites and systems for clients.',
-      p2: 'On the frontend I use React and Next.js with TypeScript. On the backend, Java with Spring Boot, Python with FastAPI or Node.js, on PostgreSQL or MySQL. I write automated tests and deploy with Docker or Vercel.',
+      p1: 'I study Systems Engineering at UTP and just finished my 8th term. Alongside that, I build websites and systems for clients.',
+      p2: 'On the frontend I use React, Next.js and Angular with TypeScript. On the backend, Java with Spring Boot, Python with FastAPI or Node.js, on PostgreSQL or MySQL. I write automated tests and deploy with Docker on Vercel, Render or my own server.',
       recruiterKicker: 'FOR COMPANIES',
       recruiterTitle: 'I am looking for a software development internship.',
       recruiterPoints: [

@@ -25,6 +25,18 @@ export const featured = [
     tech: ['React 19', 'React Router 7', 'Vite', 'Tailwind 4', 'SEO · JSON-LD'],
   },
   {
+    key: 'legal',
+    anchor: 'proyecto-legal',
+    name: 'LegalDeadline Flow',
+    badge: 'live',
+    image: '/projects/legaldeadline.webp',
+    mobile: '/projects/mobile/legaldeadline.webp',
+    url: 'legaldeadline-sigma.vercel.app',
+    demo: 'https://legaldeadline-sigma.vercel.app',
+    repo: 'https://github.com/ariancerna/LegalDeadline-Flow',
+    tech: ['Java 17', 'Spring Boot', 'Spring Security · JWT', 'Angular 21', 'PostgreSQL', 'Flyway', 'Docker', 'Vercel · Render'],
+  },
+  {
     key: 'churchEvents',
     anchor: 'proyecto-church-events',
     name: 'Church Events',
@@ -60,8 +72,9 @@ export const featured = [
   },
 ]
 
-// Projects with both a desktop and a phone screenshot, used by the hero devices.
-export const showcase = featured.filter((p) => p.image && p.mobile)
+// Projects shown on the hero devices: the ones built for real businesses.
+const SHOWCASE_KEYS = ['titan', 'iglesia', 'bloome', 'voley']
+export const showcase = SHOWCASE_KEYS.map((key) => featured.find((p) => p.key === key))
 
 export const more = [
   { key: 'stg', name: 'STG Inventory Control', url: 'https://github.com/ariancerna/tech-store', tech: 'Java · Spring Boot · React' },
