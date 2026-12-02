@@ -32,13 +32,20 @@ export default function Skills({ t }) {
         <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-x-8 gap-y-4 border-t border-line py-7">
           <div className="lg:col-span-3 lg:pt-1">
             <h3 className="label">{s.certKicker}</h3>
-            <p className="mt-2 text-sm text-faint">Cisco Networking Academy</p>
+            <p className="mt-2 text-sm text-faint">{s.certNote}</p>
           </div>
           <ul className="lg:col-span-9 list-none m-0 p-0">
             {s.certs.map((cert, i) => (
-              <li key={cert.name} className={`flex items-baseline justify-between gap-6 py-3 ${i > 0 ? 'border-t border-line' : 'pt-0 lg:pt-1'}`}>
+              <li
+                key={cert.name}
+                className={`flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6 py-3 ${i > 0 ? 'border-t border-line' : 'pt-0 lg:pt-1'}`}
+              >
                 <span className="text-[0.95rem] text-muted">{cert.name}</span>
-                <span className="font-mono text-xs text-faint shrink-0">{cert.date}</span>
+                <span className="flex items-baseline gap-3 shrink-0 whitespace-nowrap font-mono text-xs text-faint">
+                  <span className="sm:w-10">{cert.issuer}</span>
+                  <span className="text-line-strong sm:hidden" aria-hidden="true">·</span>
+                  <span className="sm:w-[4.5rem] sm:text-right">{cert.date}</span>
+                </span>
               </li>
             ))}
           </ul>
