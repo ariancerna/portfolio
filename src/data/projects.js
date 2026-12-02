@@ -33,6 +33,8 @@ export const featured = [
     mobile: '/projects/mobile/legaldeadline.webp',
     url: 'legaldeadline-sigma.vercel.app',
     demo: 'https://legaldeadline-sigma.vercel.app',
+    // Its API runs on Render's free plan, which sleeps when idle.
+    slowDemo: true,
     repo: 'https://github.com/ariancerna/LegalDeadline-Flow',
     tech: ['Java 17', 'Spring Boot', 'Spring Security · JWT', 'Angular 21', 'PostgreSQL', 'Flyway', 'Docker', 'Vercel · Render'],
   },
